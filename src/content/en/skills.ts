@@ -67,6 +67,15 @@ export const skillCategories: SkillCategory[] = [
         ],
       },
       {
+        name: "webpack · Pug",
+        proof: "Asset bundling with webpack and server-rendered Pug templates in Node.js services",
+        tags: ["G4F"],
+        links: [
+          { label: "webpack", url: "https://webpack.js.org" },
+          { label: "Pug", url: "https://pugjs.org" },
+        ],
+      },
+      {
         name: "Rendering modes",
         proof:
           "CSR, SSR, SSG, ISR, PPR — from corporate SPA, SSG and SSR routes to ISR 300s + revalidateTag",
@@ -339,8 +348,8 @@ export const skillCategories: SkillCategory[] = [
         tags: ["G4F"],
       },
       {
-        name: "Express · AdonisJS",
-        proof: "REST APIs with Express and AdonisJS (Lucid ORM) for corporate services",
+        name: "Express · Koa · AdonisJS",
+        proof: "REST APIs with Express, Koa and AdonisJS (Lucid ORM) for corporate services",
         tags: ["G4F"],
         links: [
           { label: "Express", url: "https://expressjs.com" },
@@ -390,6 +399,12 @@ export const skillCategories: SkillCategory[] = [
           { label: "MySQL", url: "https://www.mysql.com" },
           { label: "MariaDB", url: "https://mariadb.org" },
         ],
+      },
+      {
+        name: "MongoDB",
+        proof: "Document database behind Node.js services for corporate systems",
+        tags: ["G4F"],
+        links: [{ label: "MongoDB", url: "https://www.mongodb.com" }],
       },
     ],
   },
