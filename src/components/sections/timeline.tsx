@@ -3,6 +3,7 @@ import type { Experience } from "@/domain";
 import type { Locale } from "@/content";
 import { matchesFocus } from "@/lib/cv/focus";
 import { formatDuration, formatPeriod } from "@/lib/dates";
+import { employmentLabel } from "@/lib/employment";
 
 export async function Timeline({
   experiences,
@@ -45,12 +46,17 @@ export async function Timeline({
               {/* Mesma anatomia do CV: quem/onde à esquerda, quando à direita. */}
               <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-1">
                 <div>
-                  {/* Sem o selo de vínculo (freelance/meio período): o que importa
-                      é o que foi feito, não o formato do contrato. */}
+                  {/* Vínculo (contrato/meio período) junto ao cargo: explica as
+                      datas que se sobrepõem entre empregos. */}
                   <h3 className="text-lg font-medium">{experience.company}</h3>
                   <p className="mt-0.5 text-sm text-muted">
-                    {experience.role}
-                    {experience.location ? ` · ${experience.location}` : ""}
+                    {[
+                      experience.role,
+                      employmentLabel(experience.employmentType, locale),
+                      experience.location,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
                   </p>
                 </div>
                 <div className="font-mono text-xs text-muted sm:text-right">

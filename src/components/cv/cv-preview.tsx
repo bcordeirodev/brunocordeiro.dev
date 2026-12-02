@@ -6,6 +6,7 @@ import { matchesFocus, sortByFocus } from "@/lib/cv/focus";
 import type { CvLabels } from "@/lib/cv/labels";
 import { certificationKey, educationKey } from "@/lib/cv/selection";
 import { formatDuration, formatPeriod, formatYearMonth } from "@/lib/dates";
+import { employmentLabel } from "@/lib/employment";
 
 // O preview espelha o PDF (mesma ordem, mesma hierarquia) para que o que o
 // recrutador vê na tela seja o que sai no arquivo.
@@ -51,7 +52,7 @@ function ExperienceEntry({
   nowYm: string;
   focus: string[];
 }) {
-  const meta = [exp.location].filter(Boolean);
+  const meta = [employmentLabel(exp.employmentType, locale), exp.location].filter(Boolean);
   return (
     <div className="flex flex-col gap-2 border-t border-border/40 py-4 first:border-t-0 first:pt-0 last:pb-0">
       <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-1">

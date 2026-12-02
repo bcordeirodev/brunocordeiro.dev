@@ -40,11 +40,14 @@ describe("CvPreview", () => {
     expect(screen.queryByText(/s[eê]nior/i)).not.toBeInTheDocument();
   });
 
-  it("mostra duração, descrição e a linha de stack de cada experiência, sem selo de vínculo", () => {
+  it("mostra duração, descrição, vínculo não integral e a linha de stack de cada experiência", () => {
     const data = buildCvData(content, defaultSelection(content), "pt");
     render(<CvPreview data={data} locale="pt" labels={testLabels} />);
     const first = content.experiences[0]!;
-    expect(screen.queryByText(/freelance|meio período|tempo integral/i)).not.toBeInTheDocument();
+    // contratos e meio período ganham rótulo (explicam sobreposições); tempo integral não
+    expect(screen.getAllByText(/Freelance/).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Meio período/).length).toBeGreaterThan(0);
+    expect(screen.queryByText(/tempo integral/i)).not.toBeInTheDocument();
     expect(screen.getAllByText(/\d+ anos?( \d+ mes(es)?)?|\d+ mes(es)?/).length).toBeGreaterThan(0);
     // a linha de stack é um <p> com um <span> por tecnologia (para o destaque
     // do foco), então o match é pelo texto completo do parágrafo

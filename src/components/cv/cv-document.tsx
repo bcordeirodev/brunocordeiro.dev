@@ -10,6 +10,7 @@ import type { CvLabels } from "@/lib/cv/labels";
 import { pdfSafe } from "@/lib/cv/pdf-text";
 import { certificationKey, educationKey } from "@/lib/cv/selection";
 import { formatDuration, formatPeriod, formatYearMonth } from "@/lib/dates";
+import { employmentLabel } from "@/lib/employment";
 
 // No browser os TTFs vêm de `public/fonts/cv`; testes e scripts registram
 // antes de importar este módulo (ver `registerCvFonts`).
@@ -159,7 +160,7 @@ function ExperienceEntry({
   nowYm: string;
   focus: string[];
 }) {
-  const meta = [exp.location].filter(Boolean);
+  const meta = [employmentLabel(exp.employmentType, locale), exp.location].filter(Boolean);
   return (
     <View style={styles.entry} wrap={false}>
       <View style={styles.entryHead}>
