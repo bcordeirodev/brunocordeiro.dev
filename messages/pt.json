@@ -41,18 +41,6 @@
     "githubProjects": "projetos em destaque",
     "allProjects": "todos os projetos"
   },
-  "aiStats": {
-    "title": "Uso de agentes de IA",
-    "sessions": "sessões",
-    "activeDays": "dias ativos",
-    "streak": "maior sequência de dias",
-    "outputTokens": "tokens gerados no mês corrente",
-    "edits": "edições",
-    "testRuns": "execuções de teste",
-    "searches": "buscas",
-    "commands": "comandos",
-    "disclaimer": "agregados de todo o meu workflow com agentes de IA desde {since} — independem de ferramenta e de projeto"
-  },
   "footer": {
     "builtWith": "feito com next 16 — repo público",
     "downloadCv": "baixar CV"

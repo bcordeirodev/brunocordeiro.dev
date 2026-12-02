@@ -73,7 +73,7 @@ The site copy follows this order since 2026-11-22: hero stack chips, `pitch`, me
 - Link Charts case study: `src/content/{en,pt}/case-study.ts`, with live repository numbers and a snapshot fallback in `src/content/linkcharts-stats-snapshot.ts`.
 - Public code: the GitHub profile `bcordeirodev`, including this site's repository and the two Link Charts repositories.
 - GitHub activity and Grafana snapshots: `src/content/github-snapshot.ts`, `src/content/grafana-snapshot.ts`.
-- AI-assisted engineering statistics: `src/content/ai-stats.ts`.
+- AI workflow section: `src/content/{en,pt}/ai-workflow.ts` (steps must match the Link Charts case study or this repo).
 - A generated CV in PDF: `src/components/cv/`.
 
 Not available, and not to be invented: testimonials, client names or logos, a portrait photo, salary or rate information, and any metric that cannot be traced to a source above.

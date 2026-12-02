@@ -5,6 +5,7 @@ import { skillCategorySchema } from "./skill";
 import { certificationSchema } from "./certification";
 import { educationSchema } from "./education";
 import { caseStudySchema } from "./case-study";
+import { aiWorkflowSchema } from "./ai-workflow";
 
 export const siteContentSchema = z.object({
   profile: profileSchema,
@@ -13,6 +14,7 @@ export const siteContentSchema = z.object({
   certifications: z.array(certificationSchema).min(3),
   education: z.array(educationSchema).min(1),
   caseStudy: caseStudySchema,
+  aiWorkflow: aiWorkflowSchema,
 });
 
 export type SiteContent = z.infer<typeof siteContentSchema>;
@@ -24,5 +26,5 @@ export * from "./certification";
 export * from "./education";
 export * from "./case-study";
 export * from "./github";
-export * from "./ai-stats";
+export * from "./ai-workflow";
 export * from "./grafana";

@@ -4,6 +4,7 @@ import { experiences } from "./experiences";
 import { certifications } from "./certifications";
 import { education } from "./education";
 import { caseStudy } from "./case-study";
+import { aiWorkflow } from "./ai-workflow";
 
 export const ptContent = {
   profile,
@@ -12,4 +13,5 @@ export const ptContent = {
   certifications,
   education,
   caseStudy,
+  aiWorkflow,
 };

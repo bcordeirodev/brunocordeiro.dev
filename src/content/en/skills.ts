@@ -49,7 +49,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "TypeScript · JavaScript",
         proof:
-          "strict mode + noUncheckedIndexedAccess across ~570 files; ES6+ since 2016, TS end to end since 2020",
+          "strict mode + noUncheckedIndexedAccess end to end; ES6+ since 2016, TS end to end since 2020",
         tags: ["Link Charts", "SPGG/RS"],
         links: [
           { label: "TypeScript", url: "https://www.typescriptlang.org" },
@@ -98,7 +98,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "TanStack Query · SWR",
         proof:
-          "36 call sites and centralized query keys on v5 (formerly React Query); SWR on a large-scale public service system",
+          "Centralized query keys on v5 (formerly React Query); SWR on a large-scale public service system",
         tags: ["Link Charts", "G4F"],
         links: [
           { label: "TanStack Query", url: "https://tanstack.com/query" },
@@ -117,7 +117,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "Data viz",
         proof:
-          "30 ApexCharts chart components, choropleth/heatmap maps with Leaflet, tables with material-react-table",
+          "ApexCharts dashboards, choropleth/heatmap maps with Leaflet, tables with material-react-table",
         tags: ["Link Charts"],
         links: [
           { label: "ApexCharts", url: "https://apexcharts.com" },
@@ -127,7 +127,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: "i18n",
-        proof: "i18next — 13 namespaces in production; multi-language corporate product",
+        proof: "i18next namespaces in production; multi-language corporate product",
         tags: ["Link Charts", "G4F"],
         links: [{ label: "i18next", url: "https://www.i18next.com" }],
       },
@@ -143,7 +143,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: "Accessibility",
-        proof: "312 uses of aria-*, prefers-reduced-motion, layout validated at 320px",
+        proof: "ARIA semantics, prefers-reduced-motion, layout validated at 320px",
         tags: ["Link Charts"],
       },
       {
@@ -259,7 +259,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "Layered architecture",
         proof:
-          "Controller → Service → Repository — DI by interface, DTOs, Strategy/Registry, Orchestrator, Observer, ADRs; 145 PHP files, ~28k lines",
+          "Controller → Service → Repository — DI by interface, DTOs, Strategy/Registry, Orchestrator, Observer, ADRs",
         tags: ["Link Charts"],
       },
       {
@@ -295,7 +295,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "Applied security (OWASP)",
         proof:
-          "JWT httpOnly, hash_equals, 16 rate limiters, anti-spoofing (Cloudflare), anti-fraud scoring; per-request CSP, HSTS, DOMPurify and hCaptcha on a large-scale public system",
+          "JWT httpOnly, hash_equals, named rate limiters, anti-spoofing (Cloudflare), anti-fraud scoring; per-request CSP, HSTS, DOMPurify and hCaptcha on a large-scale public system",
         tags: ["Link Charts", "G4F", "SPGG/RS"],
         links: [{ label: "OWASP", url: "https://owasp.org" }],
       },
@@ -307,22 +307,22 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: "Rate limiting",
-        proof: "16 named rate limiters",
+        proof: "Named limiters keyed on the real client IP (Cloudflare)",
         tags: ["Link Charts"],
       },
       {
         name: "Idempotent queues and jobs",
-        proof: "13 jobs, retry/backoff, dedup_key UNIQUE + insertOrIgnore",
+        proof: "Retry/backoff, dedup_key UNIQUE + insertOrIgnore",
         tags: ["Link Charts"],
       },
       {
         name: "Scheduler",
-        proof: "5 tasks with withoutOverlapping",
+        proof: "Scheduled tasks with withoutOverlapping",
         tags: ["Link Charts"],
       },
       {
         name: "Structured logging with PII redaction",
-        proof: "8 channels, request_id propagated to workers",
+        proof: "Separate log channels, request_id propagated to workers",
         tags: ["Link Charts"],
       },
       {
@@ -369,7 +369,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: "PostgreSQL 15",
-        proof: "56 migrations, performance indexes, backfill, UNIQUE for idempotency",
+        proof: "Migrations, performance indexes, backfill, UNIQUE for idempotency",
         tags: ["Link Charts"],
         links: [{ label: "PostgreSQL", url: "https://www.postgresql.org" }],
       },
@@ -415,7 +415,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "Blue/green deploy",
         proof:
-          "Measured downtime: ~5min → 0s; custom bash scripts (176 lines): warm-up, health check, graceful nginx cutover, drain, abort",
+          "Measured downtime: ~5min → 0s; custom bash scripts: warm-up, health check, graceful nginx cutover, drain, abort",
         tags: ["Link Charts"],
       },
       {
@@ -466,7 +466,7 @@ export const skillCategories: SkillCategory[] = [
       },
       {
         name: "Bash",
-        proof: "Blue/green deploy scripts (176 lines) and operations",
+        proof: "Blue/green deploy scripts and operations",
         tags: ["Link Charts", "SPGG/RS"],
         links: [{ label: "GNU Bash", url: "https://www.gnu.org/software/bash/" }],
       },
@@ -620,13 +620,13 @@ export const skillCategories: SkillCategory[] = [
       {
         name: "AI-first with guardrails",
         proof:
-          "Spec-driven dev, multi-agent orchestration — ~1,929 solo commits/17 months, keeping 902 tests, PHPStan, E2E gates",
+          "Spec-driven dev, multi-agent orchestration — 17 months solo with 902 tests, PHPStan and E2E gating every merge",
         tags: ["Link Charts"],
       },
       {
         name: "Context as an artifact",
         proof:
-          "A 22KB agent-context file versioned in the repo (agent onboarding), ADRs and postmortems that feed that context, llms.txt on the frontend",
+          "An agent-context file versioned in the repo (agent onboarding), ADRs and postmortems that feed that context, llms.txt on the frontend",
         tags: ["Link Charts"],
       },
       {

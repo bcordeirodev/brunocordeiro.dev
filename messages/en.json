@@ -41,18 +41,6 @@
     "githubProjects": "featured projects",
     "allProjects": "all projects"
   },
-  "aiStats": {
-    "title": "AI agent usage",
-    "sessions": "sessions",
-    "activeDays": "active days",
-    "streak": "longest daily streak",
-    "outputTokens": "tokens generated this month",
-    "edits": "edits",
-    "testRuns": "test runs",
-    "searches": "searches",
-    "commands": "commands",
-    "disclaimer": "aggregate numbers from my entire workflow with AI agents since {since} — tool- and project-agnostic"
-  },
   "footer": {
     "builtWith": "built with next 16 — public repo",
     "downloadCv": "download CV"
