@@ -284,7 +284,7 @@ export const experiences: Experience[] = [
     role: "Desenvolvedor PHP Jr",
     employmentType: "full-time",
     start: "2016-01",
-    end: "2017-11",
+    end: "2017-05",
     location: "Brasília-DF",
     stacks: [
       "PHP 5.6",
