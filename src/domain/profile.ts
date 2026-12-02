@@ -17,6 +17,12 @@ export const profileSchema = z.object({
   stackHighlights: z.array(z.string().min(1).max(18)).min(3).max(6), // chips da OG image (≤18 chars cabem no card)
   role: z.string().min(1), // ex.: "Full Stack Engineer" — cargo indexável, sem marcador de senioridade
   languages: z.string().min(1), // ex.: "Português — nativo · Inglês — B1, quase B2"
+  // Bloco "Hiring details" do contato: fuso, vínculo, início e idiomas, para
+  // o recrutador não precisar perguntar por e-mail.
+  hiring: z
+    .array(z.object({ label: z.string().min(1), value: z.string().min(1) }))
+    .min(3)
+    .max(5),
   location: z.string().min(1), // "Brasília-DF, Brasil" — NUNCA endereço completo
   email: z.string().email(),
   github: z.string().url(),

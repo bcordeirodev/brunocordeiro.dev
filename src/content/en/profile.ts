@@ -25,6 +25,15 @@ export const profile: Profile = {
   ],
   role: "Full Stack Engineer",
   languages: "Portuguese — native · English — B1, approaching B2",
+  hiring: [
+    { label: "Time zone", value: "UTC−3 (Brasília) · full overlap with US Eastern business hours" },
+    { label: "Engagement", value: "Full-time or contract" },
+    { label: "Start", value: "2 weeks' notice" },
+    {
+      label: "Languages",
+      value: "Portuguese (native) · English for daily work: PRs, docs and async updates",
+    },
+  ],
   location: "Brasília-DF, Brazil",
   email: "bcordeiro.dev@gmail.com",
   github: "https://github.com/bcordeirodev",

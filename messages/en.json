@@ -24,7 +24,8 @@
     "updatedOn": "updated on {date}",
     "stars": "{count, plural, one {# star} other {# stars}}",
     "seeAllProjects": "see all {count} projects",
-    "close": "close"
+    "close": "close",
+    "hiringDetails": "Hiring details"
   },
   "caseStudyCard": {
     "eyebrow": "Case study",

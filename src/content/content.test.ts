@@ -85,6 +85,13 @@ describe("conteúdo", () => {
       expect(profile.languages).toMatch(/B1/);
       // nível publicado é B1 (quase B2), nunca "— B2" como nível principal
       expect(profile.languages).not.toMatch(/—\s*B2\b/);
+      // hiring details: fuso sempre presente; inglês descrito pelo uso, sem
+      // nível CEFR inflado
+      expect(profile.hiring.some((row) => /UTC−3/.test(row.value))).toBe(true);
+      expect(profile.hiring.map((row) => row.value).join(" ")).not.toMatch(
+        /\b(B2|C1|C2|fluent|fluente)\b/i,
+      );
     }
+    expect(getContent("en").profile.hiring.length).toBe(getContent("pt").profile.hiring.length);
   });
 });

@@ -25,6 +25,19 @@ export const profile: Profile = {
   ],
   role: "Full Stack Engineer",
   languages: "Português — nativo · Inglês — B1, quase B2",
+  hiring: [
+    {
+      label: "Fuso horário",
+      value: "UTC−3 (Brasília) · cobre todo o horário comercial da costa leste dos EUA",
+    },
+    { label: "Vínculo", value: "Tempo integral ou contrato" },
+    { label: "Início", value: "Aviso prévio de 2 semanas" },
+    {
+      label: "Idiomas",
+      value:
+        "Português (nativo) · Inglês no trabalho diário: PRs, documentação e comunicação assíncrona",
+    },
+  ],
   location: "Brasília-DF, Brasil",
   email: "bcordeiro.dev@gmail.com",
   github: "https://github.com/bcordeirodev",

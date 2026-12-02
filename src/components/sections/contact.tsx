@@ -15,7 +15,22 @@ export async function Contact({ profile }: { profile: Profile }) {
         {t("nav.contact")}
       </h2>
       <p className="font-mono text-lg text-accent">{profile.email}</p>
-      <p className="text-sm text-muted">{profile.languages}</p>
+      {/* Hiring details: o que o recrutador perguntaria no primeiro e-mail
+          (fuso, vínculo, início, idiomas). Substitui a linha de idiomas aqui;
+          o CV continua com `profile.languages`. */}
+      <div className="flex flex-col gap-3">
+        <h3 className="text-sm font-medium">{t("common.hiringDetails")}</h3>
+        <dl className="grid grid-cols-1 gap-x-6 gap-y-2 text-sm sm:grid-cols-[auto_1fr]">
+          {profile.hiring.map((row) => (
+            <div key={row.label} className="contents">
+              <dt className="font-mono text-xs tracking-wide text-muted uppercase sm:pt-0.5">
+                {row.label}
+              </dt>
+              <dd className="mb-2 sm:mb-0">{row.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
       <div className="flex flex-wrap items-center gap-4">
         <CopyEmailButton
           email={profile.email}
