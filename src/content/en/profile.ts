@@ -30,7 +30,7 @@ export const profile: Profile = {
   github: "https://github.com/bcordeirodev",
   linkedin: "https://www.linkedin.com/in/bruno-c-a85561142/",
   metricsAsOf: "Aug/2026",
-  asOfYm: "2026-08",
+  asOfYm: "2026-12",
   metrics: [
     { id: "years", value: 10, suffix: "+", label: "years of experience" },
     { id: "tests", value: 902, suffix: "", label: "tests gating CI" },
